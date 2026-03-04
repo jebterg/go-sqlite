@@ -1,0 +1,12 @@
+# basic sanity
+statement ok
+CREATE TABLE t(x);
+
+statement ok
+INSERT INTO t VALUES(1);
+
+query I nosort
+SELECT x FROM t;
+
+1
+
